@@ -280,6 +280,6 @@ python parts_test.py summary
 
 ## About
 
-By Siddhartha, a 2nd-year student at NIT Durgapur. The idea of combining power-law shocks with least action, and the choice of a stock return as the target, are mine. I used an AI assistant (Claude) to write much of the code and to check the maths.
+By Siddhartha, a 2nd-year student at NIT Durgapur. The idea of combining power-law shocks with least action, and the choice of a stock return as the target, are mine. I used an AI assistant to write the code for the maths.
 
 This is a student research project, not investment advice.
